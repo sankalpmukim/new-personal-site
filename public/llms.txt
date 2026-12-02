@@ -1,0 +1,55 @@
+# Sankalp Mukim
+
+> Mostly-TypeScript full-stack generalist. At IBM Cloud I’m the main author of the agent platform that production AI Ops agents run on. Off the clock I chase mountains, airplanes and the occasional very silly side project.
+
+Personal site, portfolio and articles by Sankalp Mukim, a software engineer at IBM Cloud based in Delhi.
+
+## Pages
+
+- [Home](https://sankalpmukim.dev): Mostly-TypeScript full-stack generalist at IBM Cloud, building the platform its production AI agents run on. Usually somewhere near a mountain or an airport.
+- [About](https://sankalpmukim.dev/about): Sankalp Mukim is a mostly-TypeScript full-stack generalist and software engineer at IBM Cloud, main author of its AI Ops agent platform. Background, work history and contact.
+- [Projects](https://sankalpmukim.dev/projects): Projects by Sankalp Mukim: browser extensions with real users, MCP servers, OpenCode plugins, from-scratch rebuilds, client websites and open-source pull requests.
+- [Articles](https://sankalpmukim.dev/articles): Writing on infrastructure, TypeScript, AWS costs, aviation, and one very thorough sitcom analysis.
+- [Certifications](https://sankalpmukim.dev/certifications): Sankalp Mukim’s certifications: AWS Certified Solutions Architect – Associate (SAA-C03), networking fundamentals and NGINX fundamentals.
+- [Uses](https://sankalpmukim.dev/uses): The AI coding agents, models, terminal tools, flight-sim gear and desk setup Sankalp Mukim uses every day.
+- [Gallery](https://sankalpmukim.dev/gallery): Photos by Sankalp Mukim from Himalayan treks, flights, bicycle rides and travel around India.
+
+## Featured projects
+
+- [AWS Accounts Manager](https://github.com/sankalpmukim/aws-accounts-manager): Client-side browser extension for securely managing and switching between AWS accounts. CI auto-publishes to all three stores.
+- [IBM Cloud Docs MCP Server](https://github.com/sankalpmukim/ibm-cloud-docs-mcp-server): Lets AI clients search IBM Cloud documentation. Upstreamed into IBM’s official MCP collection.
+- [OpenCode Notifier v2](https://github.com/sankalpmukim/opencode-notifier-v2): Plays a sound and sends a desktop notification when an agent needs permission, finishes, or errors.
+- [YT Ledger](https://github.com/sankalpmukim/yt-history-poc): Tracks YouTube watch time like an expense manager: categories, auto-rules, insights, and budgets that can hide over-budget videos.
+- [HTTP from TCP](https://github.com/sankalpmukim/httpfromtcp): An HTTP/1.1 server written from scratch on raw TCP sockets. It still serves http.sankalpmukim.dev.
+
+The full list, including learning builds, client sites and upstream pull requests, is on the Projects page above.
+
+## Articles
+
+- [Use Cloudflare instead of Vercel for static sites](https://sankalpmukim.dev/articles/use-cloudflare-instead-of-vercel-for-static-sites): My fully static site had terrible web vitals on Vercel and great web vitals on Cloudflare. This is the full investigation: PostHog numbers, curl forensics, official docs from both platforms, one bug I shipped and fixed, and a decision framework for which one your project should use. (2026-11-16)
+- [The Browser Is the Game Engine: Two Games, Zero Dependencies](https://sankalpmukim.dev/articles/the-platform-is-the-game-engine): How the approach-control game and Pelican Run on this site are built with plain TypeScript and Canvas — no frameworks, no game engines — and what the modern browser gives you for free if you know where to look. (2026-11-09)
+- [How Many Times Do They Say "Here We Go" in The Big Bang Theory?](https://sankalpmukim.dev/articles/here-we-go-big-bang-theory): Across all 12 seasons of The Big Bang Theory, the catchphrase shows up 56 times. Howard says it the most, Leonard uses it as a warning, and Sheldon is usually the reason. (2026-11-02)
+- [I Cut My AWS Bill to the Bone (and What It Cost Me)](https://sankalpmukim.dev/articles/cutting-my-aws-bill): A three-act story about taking a real Next.js + Postgres app from Vercel + RDS to a single, self-hosted, IPv6-only EC2 instance — pulling every cost lever, breaking several things along the way, and learning the unglamorous mechanics of how AWS actually charges you. (2026-06-28)
+- [Advanced Concurrency Control in Node.js and TypeScript](https://sankalpmukim.dev/articles/concurrency-control-guide): An article that takes you through the entire journey of implementing advanced concurrency control in Node.js and TypeScript. (2025-07-08)
+- [Casing Matters: Why Consistent Naming Conventions Make or Break Team Productivity](https://sankalpmukim.dev/articles/casing-matters): When you transition from solo coding to working in a team environment, especially in languages like JavaScript and TypeScript, naming conventions become critically important for team productivity. (2025-06-30)
+- [The Adapter Pattern: Bridging the Gap Between Powerful APIs and Developer Happiness](https://sankalpmukim.dev/articles/adapter-pattern-article): Discover how the Adapter pattern bridges powerful APIs and developer simplicity. Complete guide with examples, strategies, and implementation tips. (2025-06-28)
+- [Horizontally Scaling Realtime Applications](https://sankalpmukim.dev/articles/horizontally-scaling-realtime-applications): Here, I will explore different approaches and key concepts related to making a scalable realtime application. (2024-10-02)
+- [An Aspiring Pilot's Journal](https://sankalpmukim.dev/articles/aspiring-pilots-journal): Here, I will document my journey to becoming a pilot. I will share my experiences, challenges, and plans for the future. (2024-07-07)
+- [Simplify managing multiple AWS Accounts with AWS Accounts Manager](https://sankalpmukim.dev/articles/aws-accounts-manager): AWS Accounts Manager is a browser extension that acts as a password manager specifically for AWS accounts. It helps you manage multiple AWS accounts effortlessly, saving you time and reducing the risk of errors. (2024-05-05)
+- [My Million Dollar Startup Tech Stack in 2023](https://sankalpmukim.dev/articles/million-dollar-tech-stack): What is the hot new tech stack for startups in 2023? I will tell you in this article. (2023-02-25)
+
+## Contact and social
+
+- [Email](mailto:sankalpmukim@gmail.com)
+- [X (@sankalpgotbaned)](https://x.com/sankalpgotbaned)
+- [GitHub](https://github.com/sankalpmukim)
+- [LinkedIn](https://www.linkedin.com/in/sankalpmukim/)
+- [Instagram](https://www.instagram.com/sankalpmukim/)
+- [Download résumé (PDF)](https://sankalpmukim.dev/resume.pdf)
+
+## Feeds and legal
+
+- [RSS feed](https://sankalpmukim.dev/rss.xml): Articles by Sankalp Mukim.
+- [Sitemap](https://sankalpmukim.dev/sitemap-index.xml)
+- [Privacy Policy](https://sankalpmukim.dev/privacy): How sankalpmukim.dev and the apps, extensions and APIs published by Sankalp Mukim collect, use and disclose your information.
+- [Terms of Use](https://sankalpmukim.dev/terms): The terms of use governing sankalpmukim.dev and the apps, extensions, plugins, APIs and games published by Sankalp Mukim.

@@ -13,7 +13,7 @@ export const person = {
 export const links = {
   github: "https://github.com/sankalpmukim",
   linkedin: "https://www.linkedin.com/in/sankalpmukim/",
-  twitter: "https://twitter.com/IceCreamChai",
+  twitter: "https://x.com/sankalpgotbaned",
   instagram: "https://www.instagram.com/sankalpmukim/",
   email: "mailto:sankalpmukim@gmail.com",
   resume: "/resume.pdf",
