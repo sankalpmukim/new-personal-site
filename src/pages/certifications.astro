@@ -8,7 +8,7 @@ const groups = [...new Set(certifications.map((c) => c.group))];
 
 <Base
   title="Certifications"
-  description="Sankalp Mukim’s certifications: AWS Certified Solutions Architect – Associate (SAA-C03), networking fundamentals and NGINX fundamentals."
+  description="Sankalp Mukim’s certifications: ClickHouse Certified Developer, AWS Certified Solutions Architect – Associate (SAA-C03), networking and NGINX fundamentals."
 >
   <ChartBand
     slot="header"
@@ -33,7 +33,13 @@ const groups = [...new Set(certifications.map((c) => c.group))];
                 <h3>{c.title}</h3>
                 <p class="cert-issuer">{c.issuer}</p>
                 <p class="cert-desc">{c.description}</p>
-                <a href={c.href}>View certificate (PDF)</a>
+                <a
+                  href={c.href}
+                  target={c.external ? "_blank" : undefined}
+                  rel={c.external ? "noopener" : undefined}
+                >
+                  {c.linkLabel ?? "View certificate (PDF)"}
+                </a>
               </li>
             ))}
         </ul>

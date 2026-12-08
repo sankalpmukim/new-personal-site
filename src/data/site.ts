@@ -396,7 +396,33 @@ export const projects: Project[] = [
   },
 ];
 
-export const certifications = [
+// Certifications, rendered on /certifications in array order and grouped by `group`.
+// `code` is the exam code, or the issue month when the issuer publishes none. A
+// credential verified on the issuer's site instead of by PDF sets `linkLabel` and
+// `external` in place of the default "View certificate (PDF)" link.
+export type Certification = {
+  title: string;
+  issuer: string;
+  code: string;
+  group: string;
+  description: string;
+  href: string;
+  linkLabel?: string;
+  external?: boolean;
+};
+
+export const certifications: Certification[] = [
+  {
+    title: "ClickHouse Certified Developer",
+    issuer: "ClickHouse",
+    code: "Dec 2026",
+    group: "Data",
+    description:
+      "Hands-on, performance-based exam covering creating and deploying ClickHouse applications, modelling and storing data efficiently, writing efficient queries and optimising query performance.",
+    href: "https://www.credly.com/badges/d324f012-d497-4b22-9bf4-04ac13c855fd",
+    linkLabel: "Verify on Credly",
+    external: true,
+  },
   {
     title: "AWS Certified Solutions Architect – Associate",
     issuer: "Amazon Web Services",

@@ -10,7 +10,7 @@ Personal site, portfolio and articles by Sankalp Mukim, a software engineer at I
 - [About](https://sankalpmukim.dev/about): Sankalp Mukim is a mostly-TypeScript full-stack generalist and software engineer at IBM Cloud, main author of its AI Ops agent platform. Background, work history and contact.
 - [Projects](https://sankalpmukim.dev/projects): Projects by Sankalp Mukim: browser extensions with real users, MCP servers, OpenCode plugins, from-scratch rebuilds, client websites and open-source pull requests.
 - [Articles](https://sankalpmukim.dev/articles): Writing on infrastructure, TypeScript, AWS costs, aviation, and one very thorough sitcom analysis.
-- [Certifications](https://sankalpmukim.dev/certifications): Sankalp Mukim’s certifications: AWS Certified Solutions Architect – Associate (SAA-C03), networking fundamentals and NGINX fundamentals.
+- [Certifications](https://sankalpmukim.dev/certifications): Sankalp Mukim’s certifications: ClickHouse Certified Developer, AWS Certified Solutions Architect – Associate (SAA-C03), networking and NGINX fundamentals.
 - [Uses](https://sankalpmukim.dev/uses): The AI coding agents, models, terminal tools, flight-sim gear and desk setup Sankalp Mukim uses every day.
 - [Gallery](https://sankalpmukim.dev/gallery): Photos by Sankalp Mukim from Himalayan treks, flights, bicycle rides and travel around India.
 
